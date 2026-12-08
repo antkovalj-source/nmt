@@ -1,0 +1,147 @@
+style.css
+
+css
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+img { max-width: 100%; height: auto; }
+
+/* Шапка */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2d3748;
+    color: #fff;
+    padding: 18px 40px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+header nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header nav a:hover { text-decoration: underline; }
+
+/* Головний банер */
+.hero {
+    background-color: #6b46c1;
+    color: #fff;
+    text-align: center;
+    padding: 70px 30px;
+}
+
+.hero h1 {
+    margin: 0 0 20px;
+    font-size: 38px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 0 auto;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* Контент */
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 50px 20px 60px;
+}
+
+main h2 {
+    text-align: center;
+    color: #2d3748;
+    font-size: 30px;
+    margin: 0 0 35px;
+}
+
+.cards-container {
+    display: flex;
+    gap: 20px;
+}
+
+.v4-card {
+    flex: 1;
+    background-color: #fff;
+    border: 1px solid #cbd5e0;      /* на ПК — рамка */
+    border-top: 5px solid #2d3748;
+    border-radius: 10px;
+    padding: 25px 20px;
+}
+
+.v4-card h3 {
+    margin: 0 0 15px;
+    color: #2d3748;
+    font-size: 18px;
+}
+
+.v4-card p {
+    margin: 0;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+/* Підвал */
+footer {
+    background-color: #1a1a1a;
+    color: #fff;
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 14px;
+}
+
+footer p { margin: 8px 0; }
+
+footer a {
+    color: #f6e05e;
+    text-decoration: none;
+}
+
+footer a:hover { text-decoration: underline; }
+
+.author-text { color: #fff; }
+
+/* Адаптивність для мобільних */
+@media (max-width: 768px) {
+    /* Загальна адаптація: блоки стають один під одним */
+    header { flex-direction: column; gap: 10px; padding: 15px 20px; }
+    header nav ul { flex-direction: column; align-items: center; padding: 0; }
+    .cards-container { flex-direction: column; }
+
+    .hero { padding: 40px 20px; }
+    .hero h1 { font-size: 28px; }
+    main h2 { font-size: 24px; }
+
+    /* ІНДИВІДУАЛЬНЕ ЗАВДАННЯ (варіант 4):
+       на мобільних рамка зникає, додається тінь */
+    .v4-card {
+        border: none;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    }
+
+    /* ЗАХИСТ АВТОРСТВА: текст у підвалі стає жирним і червоним */
+    .author-text { color: #ff0000; font-weight: bold; }
+}
